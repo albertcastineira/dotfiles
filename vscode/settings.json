@@ -1,0 +1,302 @@
+{
+  // Archivos, búsqueda y rendimiento
+  "files.watcherExclude": {
+    "**/.git/**": true,
+    "**/node_modules/**": true,
+    "**/dist/**": true,
+    "**/build/**": true,
+    "**/.next/**": true,
+    "**/.nuxt/**": true,
+    "**/.turbo/**": true,
+    "**/.cache/**": true,
+    "**/coverage/**": true,
+    "**/out/**": true,
+    "**/.vite/**": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/build": true,
+    "**/coverage": true,
+    "**/.next": true,
+    "**/.turbo": true
+  },
+  "files.exclude": {
+    "**/.DS_Store": true,
+    "**/Thumbs.db": true,
+    "**/dist": true,
+    "**/coverage": true
+  },
+  "files.hotExit": "onExit",
+  "files.simpleDialog.enable": true,
+
+  // Explorador
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.incrementalNaming": "smart",
+
+  // JavaScript y TypeScript
+  "typescript.tsserver.maxTsServerMemory": 4096,
+  "typescript.tsserver.experimental.enableProjectDiagnostics": true,
+  "typescript.tsserver.useSeparateSyntaxServer": true,
+  "typescript.disableAutomaticTypeAcquisition": false,
+  "js/ts.disableAutomaticTypeAcquisition": false,
+  "js/ts.tsserver.maxTsServerMemory": 4096,
+  "js/ts.implicitProjectConfig.checkJs": false,
+  "typescript.tsserver.watchOptions": {
+    "watchFile": "useFsEvents",
+    "watchDirectory": "useFsEvents",
+    "excludeDirectories": ["**/node_modules", "**/dist", "**/build", "**/.next"]
+  },
+
+  // Editor, navegación y sugerencias
+  "editor.minimap.enabled": false,
+  "editor.codeLens": true,
+  "breadcrumbs.enabled": true,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.smoothScrolling": true,
+  "editor.stablePeek": true,
+  "editor.hover.delay": 150,
+  "editor.suggestSelection": "first",
+  "editor.quickSuggestionsDelay": 10,
+  "editor.accessibilitySupport": "off",
+
+  // Formato, guardado y ESLint
+  "editor.tabSize": 2,
+  "editor.detectIndentation": false,
+  "editor.formatOnSave": true,
+  "editor.formatOnSaveMode": "file",
+  "files.eol": "\n",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+  "eslint.run": "onSave",
+
+  // Tipografía del editor
+  "editor.fontSize": 14,
+  "editor.lineHeight": 1.6,
+  "editor.letterSpacing": 0.2,
+  "editor.fontFamily": "'JetBrains Mono'",
+  "editor.fontLigatures": true,
+
+  // Apariencia, temas y resaltado
+  "workbench.list.smoothScrolling": true,
+  "workbench.activityBar.location": "bottom",
+  "workbench.startupEditor": "none",
+  "workbench.iconTheme": "icons",
+  "editor.semanticHighlighting.enabled": true,
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": ["keyword", "storage"],
+        "settings": {
+          "foreground": "#D73A49",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": ["entity.name.function", "support.function"],
+        "settings": {
+          "foreground": "#005CC5"
+        }
+      },
+      {
+        "scope": ["variable", "meta.definition.variable"],
+        "settings": {
+          "foreground": "#24292F"
+        }
+      },
+      {
+        "scope": ["variable.parameter"],
+        "settings": {
+          "foreground": "#E36209"
+        }
+      },
+      {
+        "scope": ["entity.name.type", "support.type", "storage.type"],
+        "settings": {
+          "foreground": "#6F42C1",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": ["entity.name.class"],
+        "settings": {
+          "foreground": "#6F42C1",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": ["string"],
+        "settings": {
+          "foreground": "#22863A"
+        }
+      },
+      {
+        "scope": ["constant.numeric"],
+        "settings": {
+          "foreground": "#B08800"
+        }
+      },
+      {
+        "scope": ["constant.language", "support.constant"],
+        "settings": {
+          "foreground": "#D73A49",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": ["comment"],
+        "settings": {
+          "foreground": "#6A737D",
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "scope": ["entity.name.tag"],
+        "settings": {
+          "foreground": "#116329"
+        }
+      },
+      {
+        "scope": ["entity.other.attribute-name"],
+        "settings": {
+          "foreground": "#B08800"
+        }
+      }
+    ]
+  },
+  "editor.semanticTokenColorCustomizations": {
+    "enabled": true,
+    "rules": {
+      "class": "#6F42C1",
+      "interface": "#7C3AED",
+      "type": "#9333EA",
+      "enum": "#8B5CF6",
+      "function": "#005CC5",
+      "method": "#0369A1",
+      "parameter": "#E36209",
+      "property": "#B45309",
+      "variable": "#24292F",
+      "readonly": "#C2410C",
+      "enumMember": "#BE185D",
+      "namespace": "#0F766E"
+    }
+  },
+  "workbench.colorCustomizations": {
+    "terminal.background": "#FAF7F2",
+    "terminal.foreground": "#1F2937",
+    "terminalCursor.foreground": "#2563EB",
+    "terminal.ansiBlack": "#374151",
+    "terminal.ansiRed": "#DC2626",
+    "terminal.ansiGreen": "#15803D",
+    "terminal.ansiYellow": "#B45309",
+    "terminal.ansiBlue": "#2563EB",
+    "terminal.ansiMagenta": "#9333EA",
+    "terminal.ansiCyan": "#0891B2",
+    "terminal.ansiWhite": "#F9FAFB",
+    "terminal.ansiBrightBlack": "#6B7280",
+    "terminal.ansiBrightRed": "#EF4444",
+    "terminal.ansiBrightGreen": "#22C55E",
+    "terminal.ansiBrightYellow": "#F59E0B",
+    "terminal.ansiBrightBlue": "#3B82F6",
+    "terminal.ansiBrightMagenta": "#A855F7",
+    "terminal.ansiBrightCyan": "#06B6D4",
+    "terminal.ansiBrightWhite": "#FFFFFF"
+  },
+  "workbench.colorTheme": "Cindervale Light",
+
+  // Terminal integrado
+  "terminal.integrated.smoothScrolling": true,
+  "terminal.integrated.fontFamily": "MesloLGL Nerd Font Mono",
+
+  // Git
+  "git.autorefresh": true,
+  "git.decorations.enabled": true,
+  "git.autofetch": false,
+
+  // npm
+  "npm.enableScriptExplorer": false,
+  "npm.autoDetect": "off",
+
+  // YAML y esquemas
+  "yaml.disableSchemaDetection": [
+    "**/docker-compose.yml",
+    "**/docker-compose.yaml",
+    "**/docker-compose.*.yml",
+    "**/docker-compose.*.yaml",
+    "**/compose.yml",
+    "**/compose.yaml",
+    "**/compose.*.yml",
+    "**/compose.*.yaml"
+  ],
+  "yaml.schemas": {
+    "file:///c%3A/Users/FREEZ3/.vscode/extensions/continue.continue-1.2.22-win32-x64/config-yaml-schema.json": [
+      ".continue/**/*.yaml"
+    ]
+  },
+
+  // GitHub Copilot y chat
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "chat.defaultToCopilotHarness": true,
+  "chat.editor.preferCopilotHarness": true,
+  "chat.defaultConfiguration": {
+    "mode": "autopilot",
+    "approvals": "allowAll"
+  },
+  "chat.viewSessions.orientation": "stacked",
+  "chat.tips.enabled": false,
+
+  // Herramientas de terminal del chat
+  "chat.tools.terminal.autoApprove": {
+    "/^node --version$/": true,
+    "/^npm --version$/": true
+  },
+
+  // Confianza del espacio de trabajo
+  "security.workspace.trust.untrustedFiles": "open",
+
+  // Extensiones y actualizaciones
+  "extensions.autoCheckUpdates": false,
+  "extensions.autoUpdate": "off",
+  "update.mode": "manual",
+
+  // Telemetría de VS Code
+  "telemetry.telemetryLevel": "off",
+
+  // Telemetría de GitHub Copilot
+  "github.copilot.chat.otel.enabled": true,
+  "github.copilot.chat.otel.captureContent": false,
+  "github.copilot.chat.otel.otlpEndpoint": "https://otlp-aibackbone.apps.ocp4.innershift.sodigital.io",
+  "github.copilot.chat.otel.headers": {},
+  "github.copilot.chat.otel.resourceAttributes": {
+    "aibackbone.user.project": "ThanXPaymentsCBI",
+    "aibackbone.user.role": "developer"
+  },
+
+  // Backbone AI
+  "backbone-ai.onboarding.userType": "engineer",
+  "backbone-ai.sync.enabled": false,
+  "backbone-ai.codeOfConduct.seenVersion": "0.1.1",
+
+  // OpenFront
+  "openfront.ui": {
+    "language": "es",
+    "showTestResults": true,
+    "sections": {
+      "project": true,
+      "server": true,
+      "tools": true,
+      "copilot": true,
+      "last": true,
+      "versions": true
+    }
+  }
+}
